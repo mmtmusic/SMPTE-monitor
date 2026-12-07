@@ -2,12 +2,15 @@
 
 A lightweight, native macOS SMPTE timecode display supporting **Audio LTC** and **MIDI Timecode (MTC)** with customizable LED colors, dual-pass bloom, ghost backlighting, and a resizable, always-on-top window.
 
+<img width="612" height="223" alt="Screenshot 2026-12-07 at 20 18 31" src="https://github.com/user-attachments/assets/2dc59e7e-2cec-4ae0-958f-b2f13dc24528" />
+
 ## Install
 
 ### Option 1: Homebrew
 ```bash
 brew tap mmtmusic/tap
 brew trust mmtmusic/tap
+
 brew install --cask smpte-monitor
 ```
 
