@@ -1,18 +1,20 @@
-# SMPTE Monitor (macOS) — v0.1.0-beta
+# SMPTE Monitor (macOS) — v0.2.0-beta
 
-A lightweight, native macOS SMPTE timecode display supporting **Audio LTC** and **MIDI Timecode (MTC)** with customizable LED colors, dual-pass bloom, ghost backlighting, and a resizable, always-on-top window.
+A lightweight, native macOS SMPTE timecode display supporting **Audio LTC** and **MIDI Timecode (MTC)** with customizable LED colors, dual-pass bloom, ghost backlighting, a resizable always-on-top window, and a local Wi-Fi **Remote Display (Beta)** for tablets and phones.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mmtmusic/SMPTE-monitor/main/assets/smpte-demo.gif" alt="SMPTE Monitor Demo" width="600">
+  <img src="assets/smpte-demo.gif" alt="SMPTE Monitor Demo" width="600">
 </p>
 
 ## Install
 
-### Option 1: Homebrew
+### Option 1: Direct Download (DMG)
+Download the latest **`SMPTE_Monitor_Installer.dmg`** from the [Releases](https://github.com/mmtmusic/SMPTE-monitor/releases) page, open it, and drag **SMPTE Monitor.app** into your **Applications** folder.
+
+### Option 2: Homebrew
 ```bash
 brew tap mmtmusic/tap
 brew trust mmtmusic/tap
-
 brew install --cask smpte-monitor
 ```
 
