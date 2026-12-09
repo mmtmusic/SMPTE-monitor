@@ -1,4 +1,4 @@
-# SMPTE Monitor (macOS) — v0.2.0-beta
+# SMPTE Monitor (macOS) — v0.2.1-beta
 
 A lightweight, native macOS SMPTE timecode display supporting **Audio LTC** and **MIDI Timecode (MTC)** with customizable LED colors, dual-pass bloom, ghost backlighting, a resizable always-on-top window, and a local Wi-Fi **Remote Display (Beta)** for tablets and phones.
 
